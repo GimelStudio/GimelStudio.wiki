@@ -1,5 +1,25 @@
 # Development process
 
+The Gimel Studio repositories are hosted in the [Github Organization](https://github.com/GimelStudio) on GitHub. 
+
+**Gimel Studio is written in Dart with the Flutter framework.** 
+
+To help develop Gimel Studio, you will eventually need to become familiar with our processes and conventions.
+
+## Setting up your development environment
+
+If you are completely new to Dart and Flutter, you can find an overview of the Dart language [here](https://dart.dev/language) and documentation to get started learning Flutter [here](https://docs.flutter.dev/get-started/learn-flutter).
+
+To setup your development environment:
+
+1. Install Flutter and Dart for your system following the instructions at [docs.flutter.dev](https://docs.flutter.dev/get-started/install).
+2. Ensure that Flutter is on your path and installed correctly by running ``flutter doctor -v``. You should see a green check-mark by the platform you are developing on. For example, on Windows you should see ``[√] Windows Version (Installed version of Windows is version 10 or higher)``. Developing for the web required Chrome to be installed on your system.
+
+## Running the code
+
+1. Run ``flutter pub get`` to fetch the dependencies.
+2. If you are using VSCode (or VSCodium) as your IDE, in the lower right corner you can select a device from the list of available devices.
+3. Finally, press ``F5`` on your keyboard to build and launch the application. Alternatively, you can run ``flutter run`` in your terminal.
 
 ## Styleguides
 
