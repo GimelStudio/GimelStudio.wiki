@@ -1,8 +1,6 @@
 # Development process
 
-The Gimel Studio repositories are hosted in the [Github Organization](https://github.com/GimelStudio) on GitHub. 
-
-**Gimel Studio is written in Dart with the Flutter framework.** 
+**Gimel Studio is written in Dart with the Flutter framework.** The Gimel Studio repositories are hosted in the [Github Organization](https://github.com/GimelStudio) on GitHub. 
 
 To help develop Gimel Studio, you will eventually need to become familiar with our processes and conventions.
 
@@ -23,14 +21,6 @@ To setup your development environment:
 
 ## Styleguides
 
-### Git Commit Messages
-
-* Use the present tense ("Add feature" not "Added feature")
-* Use sentence case except for referencing a file, method, function, class, etc in the code
-* Use the imperative mood ("Move cursor to..." not "Moves cursor to...")
-* Limit the first line to 72 characters or less
-* Reference issues and pull requests liberally after the first line
-
 ### Dart Code
 
 Dart code should follow the [Effective Dart guidlines](https://dart.dev/effective-dart). 
@@ -38,6 +28,14 @@ Dart code should follow the [Effective Dart guidlines](https://dart.dev/effectiv
 The line length for the Gimel Studio codebase is ``120`` characters.
 
 You can auto-format your code by running ``dart format . -l 120`` in your terminal.
+
+### Git Commit Messages
+
+* Use the present tense ("Add feature" not "Added feature")
+* Use sentence case except for referencing a file, method, function, class, etc in the code
+* Use the imperative mood ("Move cursor to..." not "Moves cursor to...")
+* Limit the first line to 72 characters or less
+* Reference issues and pull requests liberally after the first line
 
 ## Stacked 
 
