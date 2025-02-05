@@ -22,3 +22,8 @@ For export, Gimel Studio currently rasterizes the list of ``CanvasItem``s and sa
 ### The ``.gimel`` document
 
 A Gimel Studio ``Document`` (a ``.gimel`` file) differs from a normal graphic design document formats in that a ``.gimel`` document is saved as a list of nodes and their connections rather than the objects (``CanvasItem``s) that make up what is shown onscreen. Potential challenges with this approach are file size and versioning with changes in the nodes, but at the moment none of these challenges seem insurmountable.
+
+### Properties panel
+
+![properties-panel-widgetgroup](https://github.com/user-attachments/assets/2894fa41-0489-429d-87a3-85507fb6c875)
+
