@@ -6,4 +6,4 @@ During builds for releases, the following environment variables should be define
 
 For example:
 
-``flutter build windows --release --dart-define=PLATFORM=Windows BUILD_DATETIME=2025-3-6 BUILD_COMMIT=b4dec66``
+``flutter build windows --release --dart-define=PLATFORM=Windows BUILD_DATETIME=2025-05-15T23:33:38Z BUILD_COMMIT=b4dec66``
