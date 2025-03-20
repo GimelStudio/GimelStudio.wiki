@@ -4,14 +4,18 @@
 
 To help develop Gimel Studio, you will eventually need to become familiar with our processes and conventions.
 
+## Getting started with Flutter/Dart
+
+If you are completely new to Dart and Flutter, you can find documentation to get started learning Flutter [here](https://docs.flutter.dev/get-started/learn-flutter).
+
 ## Setting up your development environment
 
-If you are completely new to Dart and Flutter, you can find an overview of the Dart language [here](https://dart.dev/language) and documentation to get started learning Flutter [here](https://docs.flutter.dev/get-started/learn-flutter).
-
-To setup your development environment:
+To setup your development environment for Gimel Studio development, you need to setup Flutter and Dart.
 
 1. Install Flutter and Dart for your system following the instructions at [docs.flutter.dev](https://docs.flutter.dev/get-started/install).
-2. Ensure that Flutter is on your path and installed correctly by running ``flutter doctor -v``. You should see a green check-mark by the platform you are developing on. For example, on Windows you should see ``[√] Windows Version (Installed version of Windows is version 10 or higher)``. Developing for the web required Chrome to be installed on your system.
+2. Ensure that Flutter is on your path and installed correctly by running ``flutter doctor -v``. You should see a green check-mark by the platform you are developing on. For example, on Windows you should see ``[√] Windows Version (Installed version of Windows is version 10 or higher)``. 
+
+Developing for the web requires the Chrome browser to be installed on your system.
 
 ## Running the code
 
